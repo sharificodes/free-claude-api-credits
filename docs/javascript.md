@@ -2,6 +2,10 @@
 
 > 🇮🇷 نسخه فارسی: [README.fa.md](../README.fa.md)
 
+## Supported models (sample)
+
+`claude-opus-4.8`, `claude-fable-5`, `deepseek-v4-flash-0731`, `deepseek-v4-pro-0813`, `gpt-5.6-luna`, `qwen3.8-27b`, `seed-2.1-turbo`, `gemma-2-2b` — full list: `GET /v1/models` or https://www.codecraftapi.com/models
+
 ```ts
 import OpenAI from "openai";
 
