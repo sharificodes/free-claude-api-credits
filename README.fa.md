@@ -15,7 +15,14 @@
 - **API Key:** `cc_your_key_here` (با `cc_` شروع می‌شود)
 - **تعرفه رایگان:** ۰.۵M توکن/ماه، بدون کارت
 
-## CodeCraft API چیست؟
+## 🔍 این ریپو درباره چیست؟
+
+این ریپو دو gateway سازگار با OpenAI برای AI coding را پوشش می‌دهد:
+
+1. **CodeCraft API** — ۳۳ مدل، تعرفه رایگان ۰.۵M توکن/ماه. ثبت‌نام: https://codecraftapi.com/?ref=CCP6VTKH
+2. **Agent Router** — Claude 3.5 Sonnet، GPT-4o، DeepSeek، Gemini با اعتبار رایگان اولیه. ثبت‌نام: https://agentrouter.org/register?aff=mNp4
+
+هر دو یک endpoint `/v1` یکپارچه دارند و با Kilo Code، Cursor، Cline، Claude Code، Continue، Aider کار می‌کنند.
 
 CodeCraft API یک gateway سازگار با OpenAI است که ۳۳ مدل را از طریق یک endpoint واحد ارائه می‌دهد. از streaming (SSE)، tool/function calling، vision input، reasoning models و embeddings پشتیبانی می‌کند. ابزارهای تأییدشده: Kilo Code، Cline، Cursor، opencode، Claude Code، Continue، Aider.
 
@@ -61,6 +68,24 @@ provider را "OpenAI Compatible"، base URL را `https://www.codecraftapi.com/
 - 403 insufficient_scope: کلید فاقد scope (models:read را نگه دارید).
 - 404 model_not_found: شناسه مدل اشتباه.
 - 429: محدودیت نرخ؛ `Retry-After` را بررسی کنید.
+
+## 🔀 گزینه جایگزین: Agent Router
+
+Agent Router دسترسی سازگار با OpenAI به Claude 3.5 Sonnet، Claude 3 Opus، GPT-4o، DeepSeek و موارد دیگر با اعتبار رایگان اولیه فراهم می‌کند.
+
+- ثبت‌نام: https://agentrouter.org/register?aff=mNp4
+- Base URL: `https://agentrouter.org/v1`
+- API Key: `sk-your_token_here`
+- مدل‌ها: `claude-3-5-sonnet-20241022`, `gpt-4o`, `deepseek-chat`, `gemini-1.5-pro` و …
+
+```bash
+curl https://agentrouter.org/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer sk-your_token_here" \
+  -d '{"model":"claude-3-5-sonnet-20241022","messages":[{"role":"user","content":"Hello"}]}'
+```
+
+> لینک Referral — شرایط تابع سیاست Agent Router.
 
 ## سلب مسئولیت
 
