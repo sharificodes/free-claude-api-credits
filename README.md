@@ -37,7 +37,14 @@
 
 ---
 
-## 🔍 What is CodeCraft API?
+## 🔍 What is this about?
+
+This repo covers two OpenAI-compatible LLM gateways for AI coding:
+
+1. **CodeCraft API** — 33 models, free tier 0.5M tokens/mo. Register: https://codecraftapi.com/?ref=CCP6VTKH
+2. **Agent Router** — Claude 3.5 Sonnet, GPT-4o, DeepSeek, Gemini with free starting credits. Register: https://agentrouter.org/register?aff=mNp4
+
+Both expose a unified `/v1` endpoint and work with Kilo Code, Cursor, Cline, Claude Code, Continue, Aider.
 
 [CodeCraft API](https://codecraftapi.com/?ref=CCP6VTKH) is an OpenAI-compatible LLM gateway exposing 33 models through a single endpoint. It supports streaming (SSE), tool/function calling, vision input, reasoning models, and embeddings. Verified coding agents: Kilo Code, Cline, Cursor, opencode, Claude Code, Continue, Aider.
 
@@ -86,7 +93,23 @@ See [FAQ.md](FAQ.md).
 - 404 model_not_found: wrong model ID.
 - 429: rate limit; check `Retry-After`.
 
-## ⚠️ Disclaimer
+## 🔀 Alternative: Agent Router
+
+Agent Router provides OpenAI-compatible access to Claude 3.5 Sonnet, Claude 3 Opus, GPT-4o, DeepSeek and more with free starting credits.
+
+- Register: https://agentrouter.org/register?aff=mNp4
+- Base URL: `https://agentrouter.org/v1`
+- API Key: `sk-your_token_here`
+- Models: `claude-3-5-sonnet-20241022`, `gpt-4o`, `deepseek-chat`, `gemini-1.5-pro`, etc.
+
+```bash
+curl https://agentrouter.org/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer sk-your_token_here" \
+  -d '{"model":"claude-3-5-sonnet-20241022","messages":[{"role":"user","content":"Hello"}]}'
+```
+
+> Referral link — terms subject to Agent Router policy.
 
 This is an unofficial community resource. Not affiliated with CodeCraft API. All claims about features, pricing, models and limits are based on official documentation at codecraftapi.com and may change. Referral link provided by the maintainer; referral terms subject to CodeCraft API's policy. No secrets or API keys are stored in this repository.
 
