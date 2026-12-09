@@ -1,5 +1,7 @@
 # ⚡ اعتبار رایگان CodeCraft API — شروع کدنویسی با ۳۳ مدل هوش مصنوعی (سازگار با OpenAI)
 
+> 🇬🇧 English version: [README.md](README.md)
+
 [![دریافت اعتبار رایگان](https://img.shields.io/badge/🎁_دریافت_اعتبار_رایگان-ثبت_نام_کن-00C853?style=for-the-badge)](https://codecraftapi.com/?ref=CCP6VTKH)
 
 > یک endpoint سازگار با OpenAI برای Claude، GPT، Gemini، DeepSeek و ۲۹ مدل دیگر — با تعرفه رایگان ۰.۵M توکن در ماه، بدون نیاز به کارت.

@@ -1,5 +1,7 @@
 # JavaScript / TypeScript
 
+> 🇮🇷 نسخه فارسی: [README.fa.md](../README.fa.md)
+
 ```ts
 import OpenAI from "openai";
 

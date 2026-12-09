@@ -1,5 +1,7 @@
 # ⚡ Free CodeCraft API Credits — Start Coding with 33 AI Models (OpenAI-Compatible)
 
+> 🇮🇷 نسخه فارسی: [README.fa.md](README.fa.md)
+
 [![Get Free Credits](https://img.shields.io/badge/🎁_GET_FREE_CREDITS-Register_Now-00C853?style=for-the-badge&logo=codecraftapi&logoColor=white)](https://codecraftapi.com/?ref=CCP6VTKH)
 [![OpenAI Compatible](https://img.shields.io/badge/API-OpenAI_Compatible-blue?style=for-the-badge&logo=openai&logoColor=white)](https://codecraftapi.com/?ref=CCP6VTKH)
 [![Models](https://img.shields.io/badge/Models-33_available-8A2BE2?style=for-the-badge)](https://codecraftapi.com/?ref=CCP6VTKH)
@@ -47,7 +49,9 @@
 
 ## 🧠 Supported Models
 
-33 models including Claude Fable 5, DeepSeek-V4, GPT-5.6 Luna, Qwen, Gemma, and more. Full list: https://www.codecraftapi.com/models. Capabilities: reasoning, vision, tools, streaming, JSON mode, web search. Filter via `GET /v1/models`.
+33 models including Claude Fable 5, DeepSeek-V4-Flash, DeepSeek-V4-Pro, GPT-5.6 Luna, Qwen3.8-27B, Seed 2.1 Turbo, Gemma 2 2B and more. Full list: https://www.codecraftapi.com/models. Capabilities: reasoning, vision, tools, streaming, JSON mode, web search. Filter via `GET /v1/models`.
+
+> 🇮🇷 نسخه فارسی این راهنما: [README.fa.md](README.fa.md)
 
 ## ⚡ 60-Second Quick Start
 

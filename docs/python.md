@@ -1,5 +1,7 @@
 # Python
 
+> 🇮🇷 نسخه فارسی: [README.fa.md](../README.fa.md)
+
 ```python
 from openai import OpenAI
 

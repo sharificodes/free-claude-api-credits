@@ -1,5 +1,7 @@
 # C# / .NET
 
+> 🇮🇷 نسخه فارسی: [README.fa.md](../README.fa.md)
+
 Use the OpenAI .NET SDK with BaseUrl `https://www.codecraftapi.com/v1` and API key `cc_...`.
 
 ```csharp
