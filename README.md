@@ -49,7 +49,7 @@
 
 ## 🧠 Supported Models
 
-33 models including Claude Fable 5, DeepSeek-V4-Flash, DeepSeek-V4-Pro, GPT-5.6 Luna, Qwen3.8-27B, Seed 2.1 Turbo, Gemma 2 2B and more. Full list: https://www.codecraftapi.com/models. Capabilities: reasoning, vision, tools, streaming, JSON mode, web search. Filter via `GET /v1/models`.
+Known model IDs include: `claude-opus-4.8`, `claude-fable-5`, `deepseek-v4-flash-0731`, `deepseek-v4-pro-0813`, `gpt-5.6-luna`, `qwen3.8-27b`, `seed-2.1-turbo`, `gemma-2-2b`. The full catalog of 33 models is available via `GET /v1/models` or https://www.codecraftapi.com/models. Capabilities: reasoning, vision, tools, streaming, JSON mode, web search.
 
 > 🇮🇷 نسخه فارسی این راهنما: [README.fa.md](README.fa.md)
 
